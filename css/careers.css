@@ -76,6 +76,8 @@
   transition: transform .7s cubic-bezier(.2, .65, .2, 1);
   will-change: transform, translate;
 }
+/* Keep the three colleagues in frame (Figma 731:2610 crops right of centre). */
+.cc-tile-culture .cc-img { object-position: 69% 50%; }
 
 .cc-card {
   position: relative;
