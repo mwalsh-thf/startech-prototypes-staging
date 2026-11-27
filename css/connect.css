@@ -105,7 +105,7 @@
   transition: background-color .35s var(--rv-ease), color .35s var(--rv-ease);
 }
 /* The other buttons go white on hover; on this white section that would
-   vanish, so these go aluminium (#ECEBE5) instead. */
+   vanish, so these go aluminium (#F3F2EE) instead. */
 .connect-btn:hover, .connect-btn:focus-visible { background: var(--st-aluminium); color: var(--st-silicon); }
 
 /* ---- Entrance: fade + subtle slide, line by line ---------------------- */
